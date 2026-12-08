@@ -1,8 +1,8 @@
 # Burger Line (prototype)
 
-A playable HTML prototype of an idle burger shop for phones, where you build the production line yourself. Potatoes,
-patties and buns roll out of crates, ride the belts you draw, get cooked by the machines you put on them, and end up in
-the hands of the animal customers at the windows.
+A playable HTML prototype of an idle burger restaurant for phones. It has no staff and no chef: you build the machines
+that run it. Potatoes, patties and buns roll out of crates, ride the belts you draw, get cooked by the machines you put on
+them, and end up in the hands of the animal customers at the windows. Automate the whole menu and the shop runs itself.
 
 - Drag a machine from the tray at the bottom onto the grass or onto a belt.
 - Draw belts with your finger, starting from a crate. Tap a belt piece to turn it.
